@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//whats-on-in-your-city//digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle digest (candidates)
+BEGIN:VEVENT
+UID:myra-melford-ches-smith-michael-formanek-splash-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:⭐ Myra Melford\, Ches Smith & Michael Formanek: Splash
+DESCRIPTION:Avant-jazz piano trio at your favorite room\n5pm\nhttps://theroyalroomseattle.com/events/\nCandidate from your digest\, not a commitment.
+LOCATION:The Royal Room
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:gary-bartz-ntu-troop-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:⭐ Gary Bartz NTU Troop
+DESCRIPTION:Spiritual-jazz saxophone legend\, seated downtown room\n7:30pm\nhttps://www.earshot.org/festival/\nCandidate from your digest\, not a commitment.
+LOCATION:Triple Door
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ahamefule-j-oluo-where-time-does-not-ache-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:⭐ Ahamefule J. Oluo: Where Time Does Not Ache
+DESCRIPTION:Seattle trumpeter's album release\, Rainier Valley hall\n7:30pm\nhttps://www.earshot.org/festival/\nCandidate from your digest\, not a commitment.
+LOCATION:Black & Tan Hall
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:simon-okelo-one-vibe-band-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Simon Okelo & One Vibe Band
+DESCRIPTION:Live East African band\, real dance floor\n8pm\nhttps://nectarlounge.com/events/calendar/\nCandidate from your digest\, not a commitment.
+LOCATION:Nectar Lounge
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:bebop-boleros-and-bossa-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Bebop Boleros and Bossa
+DESCRIPTION:Bossa and boleros at the Royal Room\n7:30pm\nhttps://theroyalroomseattle.com/events/\nCandidate from your digest\, not a commitment.
+LOCATION:The Royal Room
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:earshot-nonseq-ted-poor-orrin-evans-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Earshot/NonSeq: Ted Poor & Orrin Evans
+DESCRIPTION:Drummer-composer and pianist duo\, donation entry\n8pm\nhttps://www.waywardmusic.org/\nCandidate from your digest\, not a commitment.
+LOCATION:Chapel Performance Space (Good Shepherd Center)
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:le-bonheur-agnes-varda-1965-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:⭐ Le Bonheur (Agnès Varda\, 1965)
+DESCRIPTION:Varda on the big screen\, one night\n7:30pm\nhttps://www.siff.net/programs-and-events/nouvelles-femmes/le-bonheur-(happiness)\nCandidate from your digest\, not a commitment.
+LOCATION:SIFF Cinema Uptown
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:a-chinese-ghost-story-1987-new-restoration-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:A Chinese Ghost Story (1987)\, new restoration
+DESCRIPTION:Hong Kong ghost romance\, restored\, one night\n\nhttps://grandillusioncinema.org/\nCandidate from your digest\, not a commitment.
+LOCATION:SIFF Film Center (Grand Illusion pop-up)
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:psms-wild-mushroom-show-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
+SUMMARY:⭐ PSMS Wild Mushroom Show
+DESCRIPTION:Hundreds of local wild mushroom species\, identified\nSat noon–6pm\, Sun 10am–5pm\nhttps://www.psms.org/wild_mushroom_show.php\nCandidate from your digest\, not a commitment.
+LOCATION:Shoreline Community College
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:applelooza-at-columbia-city-farmers-market-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Applelooza at Columbia City Farmers Market
+DESCRIPTION:Apple celebration at your nearest market\n3–7pm\nhttps://seattlefarmersmarkets.org/events\nCandidate from your digest\, not a commitment.
+LOCATION:Columbia City Farmers Market (37th Ave S & S Edmunds St)
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:cedar-river-salmon-journey-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261026
+SUMMARY:Cedar River Salmon Journey
+DESCRIPTION:Naturalists point out spawning salmon\, free\nselect days\, 10am–2pm\nhttps://www.seattleaquarium.org/explore-the-aquarium/programs/cedar-river-salmon-journey/\nCandidate from your digest\, not a commitment.
+LOCATION:Cedar River sites\, Renton and Maple Valley
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:georgetown-art-attack-2026-10@whats-on-in-your-city
+DTSTAMP:20261003T203720Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Georgetown Art Attack
+DESCRIPTION:Monthly art walk\, strong on makers and textiles\nabout 12–9pm\, varies by venue\nhttps://georgetownseattle.org/art-attack/\nCandidate from your digest\, not a commitment.
+LOCATION:Georgetown galleries and studios
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

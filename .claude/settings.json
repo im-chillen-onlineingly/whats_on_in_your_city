@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Read",
+      "Edit(profiles/**)",
+      "Write(profiles/**)",
+      "Bash(python3 tools/digest.py:*)",
+      "Bash(python3 tools/seed_summary.py:*)",
+      "Bash(ls:*)",
+      "Bash(date:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)"
+      ]
+  }
+}
