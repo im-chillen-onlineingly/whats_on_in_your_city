@@ -1,0 +1,21 @@
+[
+ {"name": "EverOut Seattle", "url": "https://everout.com/seattle/", "produced": 0},
+ {"name": "Earshot Jazz", "url": "https://www.earshot.org/festival/", "produced": 3},
+ {"name": "Wayward Music Series", "url": "https://www.waywardmusic.org/", "produced": 1},
+ {"name": "The Royal Room", "url": "https://theroyalroomseattle.com/events/", "produced": 2},
+ {"name": "Nectar Lounge (found via open search)", "url": "https://nectarlounge.com/events/calendar/", "produced": 1},
+ {"name": "Northwest Film Forum", "url": "https://nwfilmforum.org/", "produced": 0},
+ {"name": "Grand Illusion Cinema", "url": "https://grandillusioncinema.org/", "produced": 1},
+ {"name": "SIFF", "url": "https://www.siff.net/", "produced": 1},
+ {"name": "Seattle Neighborhood Farmers Markets", "url": "https://seattlefarmersmarkets.org/events", "produced": 1},
+ {"name": "Puget Sound Mycological Society", "url": "https://www.psms.org/", "produced": 1},
+ {"name": "Seattle Arts & Lectures", "url": "https://lectures.org/", "produced": 1},
+ {"name": "Elliott Bay Book Company", "url": "https://www.elliottbaybook.com/events/calendar", "produced": 0},
+ {"name": "Town Hall Seattle", "url": "https://townhallseattle.org/calendar/", "produced": 0},
+ {"name": "Georgetown Art Attack", "url": "https://georgetownseattle.org/art-attack/", "produced": 1},
+ {"name": "Seattle Aquarium Cedar River Salmon Journey", "url": "https://www.seattleaquarium.org/", "produced": 1},
+ {"name": "Seward Park Audubon Center", "url": "https://www.audubon.org/seward-park", "produced": 0},
+ {"name": "Bike Works", "url": "https://bikeworks.org/", "produced": 1},
+ {"name": "Seattle Peer Japanese Study (Meetup)", "url": "https://www.meetup.com/seattle-peer-japanese-study/", "produced": 1},
+ {"name": "Open Seattle Japanese Language and Culture (Meetup)", "url": "https://www.meetup.com/japaneseseattle/", "produced": 0}
+]

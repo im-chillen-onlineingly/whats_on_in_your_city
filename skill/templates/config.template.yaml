@@ -1,0 +1,48 @@
+# What's On In Your City: per-profile settings.
+# Everything here is about one person. This file stays on your machine
+# (profiles/ is gitignored, except the fictional example).
+
+city: Your City                 # used in searches and digest titles
+region: State or region         # helps disambiguate (e.g. Springfield, IL vs Springfield, MA)
+home_area: Your neighborhood    # where distances are measured from
+timezone: America/Los_Angeles
+
+travel:
+  modes: [walk, transit]        # walk, bike, transit, car
+  easy_radius: "30 min door to door"     # fine for anything decent
+  stretch_radius: "60 min, or a day trip for something rare"
+  day_trips: []                 # e.g. [the coast, the mountains, a nearby town]
+
+cadence:
+  every: week                   # week | two-weeks
+  day: sunday                   # day the scheduled run happens
+  time: "08:00"
+
+mode: calibration               # calibration (broad, learning) | steady (tighter)
+item_cap: 20                    # max items per digest; never padded to reach it
+lookahead_weeks: 8              # how far ahead "save the date" items may go
+
+# Optional outputs. All off by default. See skill/adapters/ and the README.
+adapters:
+  ics:
+    enabled: false              # writes calendar/candidates.ics, no alarms, no invites
+    priorities: [top-pick, solid]
+  google_calendar:
+    enabled: false
+    calendar_name: "City Digest"   # a dedicated calendar; never your main one by default
+    calendar_id: ""             # filled in by the first run
+    priorities: [top-pick, solid]
+    digest_ready_event: false   # one event per run that is allowed to notify you
+    attendees: []               # leave empty; anyone listed here gets a real invite
+  notion:
+    enabled: false
+    parent_page_url: ""         # the one Notion page shared with the connector
+    items_database_url: ""      # created by the adapter on first run if empty
+    items_data_source: ""       # collection://... id, filled in by the first run
+    digests_database_url: ""
+    digests_data_source: ""
+  email:
+    enabled: false
+    method: gmail_draft         # gmail_draft | gmail_send | smtp
+    to: ""                      # your own address; nobody else is ever added
+    subject_prefix: ""          # defaults to "<city> Digest"

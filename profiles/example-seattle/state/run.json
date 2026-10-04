@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-03",
+  "mode": "calibration",
+  "items": [
+    "cedar-river-salmon-journey-2026-10",
+    "simon-okelo-one-vibe-band-2026-10",
+    "applelooza-at-columbia-city-farmers-market-2026-10",
+    "bebop-boleros-and-bossa-2026-10",
+    "earshot-nonseq-ted-poor-orrin-evans-2026-10",
+    "georgetown-art-attack-2026-10",
+    "gary-bartz-ntu-troop-2026-10",
+    "le-bonheur-agnes-varda-1965-2026-10",
+    "ahamefule-j-oluo-where-time-does-not-ache-2026-10",
+    "myra-melford-ches-smith-michael-formanek-splash-2026-10",
+    "psms-wild-mushroom-show-2026-10",
+    "a-chinese-ghost-story-1987-new-restoration-2026-10",
+    "barbara-kingsolver-seattle-arts-lectures-2026-10",
+    "bike-works-open-shop",
+    "seattle-peer-japanese-study-conversation-meetup"
+  ],
+  "season": "Early October in western Washington: apples and pears are at their peak (hence Applelooza), and winter squash, kale, chard and Brussels sprouts are coming in strong, sweeter after the first cold nights. The last tomatoes and peppers are finishing, so grab them now. Fall rains bring wild chanterelles and lobster mushrooms to market stalls and foraging walks, which the PSMS show on Oct 24–25 is built around. (General seasonal guidance, not checked against a specific market list this run.)",
+  "notes": [
+    "First run for this profile: 15 new items (the cap), 0 updated, 0 marked past. Calibration mode, so the filter is deliberately loose.",
+    "Earshot Jazz Festival (Oct 7–25) dominates the music list. Three festival shows are top picks. Gary Bartz, Melford and Oluo all fit the spiritual and avant end Sam asked for.",
+    "Left out on purpose: Grupo Falso Baiano (Brazilian choro, Royal Room, Oct 18) appeared in a search summary but not on the venue page, so the date isn't verified yet. A 'Brazil' music weekend that came up in search turned out to be in Phoenix (mim.org), not Seattle. Tasveer Film Festival (South Asian cinema, Oct 13–18) didn't fit under the cap. It's mentioned here because Sam wants to know festivals exist.",
+    "No live Afrobeat band shows found for October beyond Simon Okelo. Most 'Afrobeats' listings are DJ nights. Keep running the interest-first Afrobeat and highlife search every run.",
+    "Literary: Elliott Bay's calendar and Town Hall's calendar didn't load as text this run, so only the SAL event came through. Next run, search EverOut's readings & talks filter instead.",
+    "Source flagged: Open Seattle Japanese Language and Culture (meetup.com/japaneseseattle) is dormant. Its successor, Japan Seattle ABC Network, is mostly Eastside. Proposed: replace it in sources.md (done in this example run).",
+    "Seward Park Audubon's events page now redirects to audubon.org and lists no dated walks. No birding item this week.",
+    "Categories with nothing dated this run: birding, low tides (out of season), Filipino/Vietnamese openings, ceramics-specific shows. They stay in the sweep during calibration."
+  ]
+}

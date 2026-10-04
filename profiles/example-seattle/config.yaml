@@ -1,0 +1,46 @@
+# What's On In Your City: per-profile settings.
+# FICTIONAL EXAMPLE PROFILE ("sam" is a made-up persona).
+
+city: Seattle
+region: WA
+home_area: Beacon Hill
+timezone: America/Los_Angeles
+
+travel:
+  modes: [transit, bike, walk]  # car share only for something special
+  easy_radius: "anywhere near a Link light rail station"
+  stretch_radius: "Ballard or Fremont on a weeknight; Tacoma or Everett only if rare"
+  day_trips: [Olympic Peninsula tide pools, Mount Rainier in summer]
+
+cadence:
+  every: week
+  day: sunday
+  time: "08:00"
+
+mode: calibration
+item_cap: 15
+lookahead_weeks: 8
+
+adapters:
+  ics:
+    enabled: true               # safe local file; turned on to demo it
+    priorities: [top-pick, solid]
+  google_calendar:
+    enabled: false
+    calendar_name: "City Digest"
+    calendar_id: ""
+    priorities: [top-pick, solid]
+    digest_ready_event: false
+    attendees: []
+  notion:
+    enabled: false
+    parent_page_url: ""
+    items_database_url: ""
+    items_data_source: ""
+    digests_database_url: ""
+    digests_data_source: ""
+  email:
+    enabled: false
+    method: gmail_draft
+    to: ""
+    subject_prefix: ""

@@ -218,3 +218,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# What's On In Your City: keep personal data out of the repo
+# ---------------------------------------------------------------
+# Handoff bundle (contains private listening data). Never commit.
+portland-digest-handoff/
+reference-from-tom/
+
+# Per-user profiles are private by default. Only the fictional
+# example profile ships with the repo.
+profiles/*
+!profiles/README.md
+!profiles/example-seattle/
+# Private seed exports (Spotify, Last.fm, Letterboxd...) never ship,
+# even inside the example profile.
+profiles/*/seed/
+profiles/*/private/
+
+# Scheduler logs and local overrides
+logs/
+.claude/settings.local.json
+.DS_Store
