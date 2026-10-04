@@ -27,20 +27,27 @@ mkdir -p logs
 LOG="logs/$PROFILE-$(date +%F).log"
 
 # Only the tools a digest run needs. Edits are limited to the profile folder.
-ALLOWED="WebSearch WebFetch Read Edit(profiles/$PROFILE/**) Write(profiles/$PROFILE/**) Bash(python3 tools/digest.py:*)"
+# An array, because some rules contain spaces.
+ALLOWED=(
+  "WebSearch"
+  "WebFetch"
+  "Read"
+  "Edit(profiles/$PROFILE/**)"
+  "Write(profiles/$PROFILE/**)"
+  "Bash(python3 tools/digest.py:*)"
+)
 
 # Connector-based adapters (Notion, Google Calendar, Gmail) need their MCP tools
 # allowed too. List them in profiles/<name>/allowed-tools.txt, one per line.
 if [ -f "profiles/$PROFILE/allowed-tools.txt" ]; then
   while IFS= read -r tool; do
     [[ -z "$tool" || "$tool" == \#* ]] && continue
-    ALLOWED="$ALLOWED $tool"
+    ALLOWED+=("$tool")
   done < "profiles/$PROFILE/allowed-tools.txt"
 fi
 
 {
   echo "=== digest run for $PROFILE at $(date) ==="
-  # shellcheck disable=SC2086
-  claude -p "/digest $PROFILE" --allowedTools $ALLOWED
-  echo "=== finished at $(date) ==="
+  claude -p "/digest $PROFILE" --allowedTools "${ALLOWED[@]}" < /dev/null
+  echo "=== finished at $(date) (exit $?) ==="
 } >> "$LOG" 2>&1

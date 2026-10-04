@@ -44,7 +44,8 @@ Check it with `python3 tools/digest.py email <profile> <digest path> --dry-run`,
 
 1. Body: the digest file's at-a-glance section, up to the "Details" heading, plus the "In season" paragraph if there is one. Then a line with the full digest's file path and, if the Notion adapter is on, the digest page link. Don't write new content: reuse what the run produced.
 2. Recipient: exactly `to`. No BCC, and no other recipients unless they're listed under `cc_confirmed` (see Safety). If `to` is empty or isn't an email address, skip and note it.
-3. `smtp`: run `python3 tools/digest.py email <profile> profiles/<name>/digests/<date>.md`. `gmail_*`: create the draft or send with the connector, using the same subject and body.
+3. Plain text: the Gmail connector's body field doesn't render Markdown, so strip `**`, backticks and `#` heading markers, and turn headings into short capitalized lines, before sending. (Tested 2026-10-03: the draft reads cleanly that way.)
+4. `smtp`: run `python3 tools/digest.py email <profile> profiles/<name>/digests/<date>.md`. `gmail_*`: create the draft or send with the connector, using the same subject and body.
 
 ## Safety
 
