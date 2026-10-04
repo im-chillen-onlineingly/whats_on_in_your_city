@@ -10,7 +10,28 @@ Here's what a digest looks like: [`profiles/example-seattle/digests/2026-10-03.m
 - **Python 3**, which runs the small bookkeeping script. On a Mac, open Terminal and type `python3 --version`. If macOS offers to install "command line developer tools", say yes. On Windows, install it from [python.org](https://www.python.org/downloads/).
 - This folder on your computer: click **Code → Download ZIP** on GitHub and unzip it, or `git clone` it.
 
-That's all. No accounts or API keys are needed for the basic digest.
+That's all. **You don't need Notion, Google Calendar, Gmail or any other account.** The digest is a plain Markdown file in this folder. Those three are optional extras for sending the results somewhere else; see [Optional outputs](#optional-outputs).
+
+## Try it first with the example (optional, about 10 minutes)
+
+Before setting up your own profile, you can see a full run using **Sam**, a made-up Seattle persona that ships with the repo. Sam's folder shows every input a real user ends up with:
+
+| File | What it is | Yours comes from |
+|---|---|---|
+| [`config.yaml`](profiles/example-seattle/config.yaml) | City, neighborhood, travel radius, schedule, item cap, outputs | `/onboard` |
+| [`taste-profile.md`](profiles/example-seattle/taste-profile.md) | Likes and dislikes, in their own words | `/onboard` |
+| [`sources.md`](profiles/example-seattle/sources.md) | Where to look for events in that city | `/onboard` (source search) |
+| [`inbox.md`](profiles/example-seattle/inbox.md) | Things the digest missed (empty to start) | You, any time |
+| [`onboarding-transcript.md`](profiles/example-seattle/onboarding-transcript.md) | What the interview felt like | For reference only |
+| [`digests/2026-10-03.md`](profiles/example-seattle/digests/2026-10-03.md) | A finished digest | Every run |
+
+To run it yourself, copy Sam into a scratch folder, so the committed example stays as it is. The copy is ignored by git. In Terminal, in this folder:
+
+```bash
+cp -R profiles/example-seattle profiles/try-sam
+```
+
+Then in Claude Code, in this folder, type `/digest try-sam`. You'll get a fresh digest for Sam in `profiles/try-sam/digests/`, with this week's real Seattle events. Delete `profiles/try-sam` when you're done.
 
 ## Setup (about 5 minutes, plus a 15–25 minute chat)
 
