@@ -26,14 +26,14 @@ fi
 mkdir -p logs
 LOG="logs/$PROFILE-$(date +%F).log"
 
-# Only the tools a digest run needs. Edits are limited to the profile folder.
+# Only the tools a digest run needs. Edits (Edit covers every file write) are
+# limited to the profile folder.
 # An array, because some rules contain spaces.
 ALLOWED=(
   "WebSearch"
   "WebFetch"
   "Read"
   "Edit(profiles/$PROFILE/**)"
-  "Write(profiles/$PROFILE/**)"
   "Bash(python3 tools/digest.py:*)"
 )
 

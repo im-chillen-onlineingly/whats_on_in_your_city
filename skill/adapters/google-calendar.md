@@ -34,6 +34,18 @@ Creates muted all-day "candidate" events for dated top picks and solid options o
    - Cancelled: update the title to start with `CANCELLED: ` and keep the event, so you can see what fell through. Don't delete events.
 4. **Optional "digest ready" event.** If `digest_ready_event: true`, create one short timed event (15 minutes, starting a few minutes after the run ends) titled "<city> digest ready — <date>", with the path to the digest file and the counts in the description, and a single popup reminder at 0 minutes. That's the only event allowed to notify.
 
+## Connector notes (tested 2026-10-03)
+
+With the Google Calendar connector, these settings gave the right result. The event came back with `useDefaultReminders: false`, no reminder overrides, `transparency: transparent` and no attendees:
+
+- `allDay: true`, `startTime` and `endTime` at local midnight, with `endTime` the day *after* the last day;
+- `useDefaultReminders: false` and no `overrideReminders` (no reminders at all);
+- `availability: AVAILABILITY_FREE`, `colorId: "8"`;
+- `notificationLevel: NONE` on create and on every update;
+- `calendarId` set to the saved City Digest ID, always. The connector defaults to the primary calendar when it's left out.
+
+To find the adapter's own events, list events on that calendar with `fullText: "city-digest"` and a date range, then keep only results whose description contains the exact `[city-digest:<item-id>]` line. Updates only need the fields that changed.
+
 ## Safety
 
 - Never add attendees. If `attendees` in config is non-empty, ask the person in an interactive run before inviting anyone, every time someone new appears. In a headless run, ignore it and note it.

@@ -445,6 +445,7 @@ def cmd_record_sources(args) -> None:
     for src in checked:
         rec = data["sources"].setdefault(src["name"], {"url": src.get("url"), "checks": 0, "productive": 0,
                                                        "empty_streak": 0, "last_productive": None})
+        same_day = rec.get("last_checked") == run_day
         rec["checks"] += 1
         rec["last_checked"] = run_day
         if src.get("url"):
@@ -453,7 +454,8 @@ def cmd_record_sources(args) -> None:
             rec["productive"] += 1
             rec["empty_streak"] = 0
             rec["last_productive"] = run_day
-        else:
+        elif not same_day:
+            # The streak counts days, so two runs on one day can't flag a source.
             rec["empty_streak"] += 1
     save_store(pdir, data)
     print(json.dumps({"recorded": len(checked), "stale_sources": stale_sources(data)}, indent=2))

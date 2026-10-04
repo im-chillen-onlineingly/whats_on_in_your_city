@@ -38,7 +38,9 @@ adapters:
     enabled: false
     parent_page_url: ""         # the one Notion page shared with the connector
     items_database_url: ""      # created by the adapter on first run if empty
+    items_data_source: ""       # collection://... id, filled in by the first run
     digests_database_url: ""
+    digests_data_source: ""
   email:
     enabled: false
     method: gmail_draft         # gmail_draft | gmail_send | smtp

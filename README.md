@@ -65,6 +65,8 @@ scripts/install-schedule.sh <your-name> --remove
 
 **Claude desktop app, scheduled task.** In a Code session in this folder, ask Claude to *"schedule `/digest <your-name>` every Sunday at 8am"*, or use the app's scheduled-tasks feature with the prompt `/digest <your-name>`. The app has to be open at that time.
 
+Scheduled runs use the `claude` command-line tool, which has its own login, separate from the desktop app. Before the first scheduled run, open Terminal, run `claude`, type `/login` and sign in. Run `claude auth status` to check: it should say `"loggedIn": true`. A test run (`scripts/run-digest.sh <your-name>`) takes about 10 minutes, and its log is saved in `logs/`.
+
 Scheduled runs use `scripts/run-digest.sh`, which only allows web search, reading files, writing inside your own profile folder, and the bookkeeping script. If a scheduled run needs to ask you something, it makes a sensible choice instead and notes it at the bottom of the digest under **Run notes**.
 
 ## Giving feedback (this is what makes it good)

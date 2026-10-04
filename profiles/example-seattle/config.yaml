@@ -36,7 +36,9 @@ adapters:
     enabled: false
     parent_page_url: ""
     items_database_url: ""
+    items_data_source: ""
     digests_database_url: ""
+    digests_data_source: ""
   email:
     enabled: false
     method: gmail_draft

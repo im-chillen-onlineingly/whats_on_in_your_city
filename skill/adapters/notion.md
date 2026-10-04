@@ -4,15 +4,17 @@ Mirrors the tracked store into a Notion database (one row per item, full write-u
 
 ## Setup
 
-1. Connect **Notion** in Claude (claude.ai → Settings → Connectors). In Notion, share one parent page with the connection, for example a page called "City Digest". The adapter only ever works under that page.
+1. Connect **Notion** in Claude (claude.ai → Settings → Connectors). Create an empty page, for example "City Digest", and copy its link (••• → Copy link). With Notion's hosted connector there's no separate sharing step: it can reach whatever your account can. That's exactly why the adapter limits itself to this one page.
 2. In `config.yaml`:
    ```yaml
    adapters:
      notion:
        enabled: true
-       parent_page_url: "https://www.notion.so/..."   # the page you shared
+       parent_page_url: "https://app.notion.com/p/..."   # the page you created
        items_database_url: ""      # filled in by the first run
+       items_data_source: ""       # filled in by the first run
        digests_database_url: ""    # filled in by the first run
+       digests_data_source: ""     # filled in by the first run
    ```
 3. For scheduled runs, add the connector's fetch, create-pages, update-page and create-database tools to `profiles/<name>/allowed-tools.txt`. Don't allow its search, comment, move or user-lookup tools. The adapter doesn't need them.
 
@@ -45,6 +47,12 @@ Then create "<city> digests" (Name as a title, Date, Items added as a number, It
 2. **New rows added by hand** (no Item ID) are user-added items. Handle them as in `skill/feedback.md` section 3, then fill in their Item ID.
 3. **Upsert every item touched this run** (new, updated, marked past, cancelled), matching on Item ID. The page body is the item's `body`, followed by the source list and any change history. Set Status and Last checked every time.
 4. **Create one page in the digests database**, titled "Digest — <run date>", using the run date rather than a date range (save-the-date items can be months out). The body is the at-a-glance section of that run's digest file. Fill in the counts.
+
+## Connector notes (tested 2026-10-03)
+
+- Create databases with the connector's create-database tool, `parent` set to the page ID. Keep the returned `collection://...` data-source ID: new rows go under that ID, not under the database URL. Save it in config as `items_data_source` and `digests_data_source`.
+- Date properties are written as split keys: `date:Date:start`, `date:Date:end` (ranges only), `date:Date:is_datetime: 0`. Multi-select values are a JSON array string, for example `"[\"Food\", \"Outdoor\"]"`.
+- To read feedback, fetch each row page you created (by the URL you stored) or query the items data source. Don't use workspace search.
 
 ## Safety
 
